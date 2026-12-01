@@ -18,7 +18,7 @@ import {
 import {
   Link,
   useParams
-} from "react-router"
+} from "react-router-dom"
 
 import { useState } from "react"
 
@@ -165,7 +165,7 @@ function DestinoDetalle() {
       try {
         const respuesta =
           await fetch(
-            `${import.meta.env.BASE_URL}graphql`,
+            "graphql",
             {
               method: "POST",
 
@@ -600,3 +600,4 @@ function DestinoDetalle() {
 }
 
 export default DestinoDetalle
+

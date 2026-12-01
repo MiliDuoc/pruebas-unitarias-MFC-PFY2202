@@ -1,11 +1,11 @@
-import {
+﻿import {
   Box,
   Button,
   Paper,
   Typography
 } from "@mui/material"
 
-import { Link } from "react-router"
+import { Link } from "react-router-dom"
 
 function Home() {
   return (
@@ -53,8 +53,8 @@ function Home() {
             opacity: 0.95
           }}
         >
-          Descubre destinos únicos en Chile y encuentra vuelos,
-          hoteles y experiencias para planificar tu próxima aventura.
+          Descubre destinos Ãºnicos en Chile y encuentra vuelos,
+          hoteles y experiencias para planificar tu prÃ³xima aventura.
         </Typography>
 
         <Button

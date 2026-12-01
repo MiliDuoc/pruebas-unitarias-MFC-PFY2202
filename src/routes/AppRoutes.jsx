@@ -1,7 +1,7 @@
 ﻿import {
   Route,
   Routes
-} from "react-router"
+} from "react-router-dom"
 
 import Home from "../pages/Home"
 import Inicio from "../pages/Inicio"

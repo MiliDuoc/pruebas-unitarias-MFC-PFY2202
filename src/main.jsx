@@ -7,7 +7,7 @@ import {
 } from "@mui/material"
 
 import { ApolloProvider } from "@apollo/client/react"
-import { HashRouter } from "react-router"
+import { HashRouter } from "react-router-dom"
 
 import App from "./App.jsx"
 import apolloClient from "./services/apolloClient"

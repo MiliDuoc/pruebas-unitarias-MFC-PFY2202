@@ -7,7 +7,7 @@
   Typography
 } from "@mui/material"
 
-import { Link } from "react-router"
+import { Link } from "react-router-dom"
 import AppRoutes from "./routes/AppRoutes"
 
 function App() {
